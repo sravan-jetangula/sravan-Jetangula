@@ -87,18 +87,6 @@ I build practical AI applications that connect language models, retrieval, autom
 St. Peter’s Engineering College · Jawaharlal Nehru Technological University Hyderabad  
 Expected graduation: 2027
 
-## 📊 GitHub Overview
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sravan-jetangula&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sravan-jetangula&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://streak-stats.demolab.com?user=sravan-jetangula&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-</div>
-
----
 
 ## 🤝 Let's Connect
 
