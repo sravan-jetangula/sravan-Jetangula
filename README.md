@@ -2,7 +2,7 @@
 
 **AI/ML • Generative AI • Agentic AI • LLM Applications • Python Backend**
 
-I build practical software that applies machine learning and language models to real workflows — from retrieval-augmented applications and multi-agent systems to developer tools and data-driven products.
+I build practical software that applies machine learning and language models to real workflows — from retrieval pipelines and AI-assisted developer tools to data-driven applications.
 
 - **Location:** Hyderabad, Telangana, India
 - **Education:** B.Tech, Artificial Intelligence & Machine Learning — St. Peter's Engineering College (JNTUH), expected 2027
