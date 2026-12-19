@@ -44,12 +44,12 @@ I prioritise projects where the repository lets reviewers inspect the implementa
 | Project | What it demonstrates | Maturity |
 |---|---|---|
 | [Gen Astra AI](https://github.com/sravan-jetangula/Gen-Astra-AI-) | Code explanation and review workflow, email/password authentication, Groq integration, review history, PDF reports and Docker-isolated execution design. | **MVP · active development** |
-| [ThreadRAG](https://github.com/sravan-jetangula/ThreadRAG-AI-Email-Thread-Intelligence-System) | Thread-constrained email/attachment retrieval, BM25 + FAISS hybrid search, conversational memory, evidence selection and message/page citations. | **Research prototype** |
 | [EduSense AI](https://github.com/sravan-jetangula/EduSense-AI-EdTech-Recommender-System) | FastAPI + Streamlit learning analytics, cohort-relative performance features and configurable rule-based study recommendations. | **Academic project** |
 | [AIPulse — AI News Aggregator](https://github.com/sravan-jetangula/Smart-AI-News-Aggregator) | RSS ingestion, article deduplication, FastAPI/SQLite services, Groq-assisted summaries and simulated social broadcasting. | **MVP / demonstration** |
 
 ### Additional projects
 
+- [ThreadRAG](https://github.com/sravan-jetangula/ThreadRAG-AI-Email-Thread-Intelligence-System) — experimental email/attachment RAG implementation with BM25 + FAISS retrieval and citation-oriented answer assembly. The repository currently has Streamlit/API integration and dependency-manifest gaps, so it is **not yet a verified runnable demo**.
 - [AI Resume Enhancer](https://github.com/sravan-jetangula/AI-resume-enhancer) — early resume-processing prototype. Its current scoring is keyword-overlap based and its improvement output is template-generated; it is **not** an ATS validation product or a verified LLM resume writer.
 - [Lead Intelligence Agent](https://github.com/sravan-jetangula/lead-intelligence-agent) — proof of concept using title-keyword scoring and sample rows; not a production lead-enrichment service.
 - [Multi-Agent Research Assistant](https://github.com/sravan-jetangula/multi-agent-research-assistant) — current code is a single-request Groq research-report generator. Despite the repository name, the checked implementation does not currently orchestrate multiple agents.
