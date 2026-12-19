@@ -1,4 +1,4 @@
-# Sravan Kumar Jetangula | AI/ML Portfolio
+# Sravan Kumar Jetangula 
 
 **AI/ML • Generative AI • Agentic AI • LLM Applications • Python Backend**
 
