@@ -39,23 +39,27 @@ I also contribute to AI product development at **Raudra AI Labs**.
 
 ## Selected projects
 
-These are selected repositories from my work. Each project link leads to its source repository so you can inspect the implementation and its documentation.
+I prioritise projects where the repository lets reviewers inspect the implementation, design decisions and limitations. These are source-code projects; no deployment is labelled live unless the public application has been smoke-tested.
 
-| Project | Overview | Status |
+| Project | What it demonstrates | Maturity |
 |---|---|---|
-| [Gen Astra AI](https://github.com/sravan-jetangula/Gen-Astra-AI-) | Developer-assistance workbench for code explanation, issue analysis, improvement suggestions, contextual questions and PDF reports. Includes an isolated Docker-based execution design. | MVP · active development |
-| [ThreadRAG](https://github.com/sravan-jetangula/ThreadRAG-AI-Email-Thread-Intelligence-System) | Email and attachment RAG system with thread-scoped retrieval, BM25 + FAISS hybrid search, conversational memory and message/page citations. | Prototype |
-| [Multi-Agent Research Assistant](https://github.com/sravan-jetangula/multi-agent-research-assistant) | Research workflow that coordinates AI agents through a Python API and browser-based interface. | Project |
-| [AI Resume Enhancer](https://github.com/sravan-jetangula/AI-resume-enhancer) | Resume and job-description analysis, skill-gap insights and AI-assisted resume improvement with document export. | Project |
-| [Lead Intelligence Agent](https://github.com/sravan-jetangula/lead-intelligence-agent) | Proof of concept for researching, enriching and prioritising potential leads using structured signals. | Proof of concept |
-| [EduSense AI](https://github.com/sravan-jetangula/EduSense-AI-EdTech-Recommender-System) | Learning recommender that analyses student performance and creates structured study plans with targeted practice. | Project |
-| [EcoWatt Nexus AI](https://github.com/sravan-jetangula/EcoWatt-Nexus-AI) | Energy forecasting and appliance-load optimisation concept focused on household energy insights. | Project |
+| [Gen Astra AI](https://github.com/sravan-jetangula/Gen-Astra-AI-) | Code explanation and review workflow, email/password authentication, Groq integration, review history, PDF reports and Docker-isolated execution design. | **MVP · active development** |
+| [ThreadRAG](https://github.com/sravan-jetangula/ThreadRAG-AI-Email-Thread-Intelligence-System) | Thread-constrained email/attachment retrieval, BM25 + FAISS hybrid search, conversational memory, evidence selection and message/page citations. | **Research prototype** |
+| [EduSense AI](https://github.com/sravan-jetangula/EduSense-AI-EdTech-Recommender-System) | FastAPI + Streamlit learning analytics, cohort-relative performance features and configurable rule-based study recommendations. | **Academic project** |
+| [AIPulse — AI News Aggregator](https://github.com/sravan-jetangula/Smart-AI-News-Aggregator) | RSS ingestion, article deduplication, FastAPI/SQLite services, Groq-assisted summaries and simulated social broadcasting. | **MVP / demonstration** |
 
-### Project review notes
+### Additional projects
 
-- Project status describes maturity, not a claim of production readiness.
-- Features, setup instructions and limitations should be checked in each repository's README and source.
-- A project is labelled **live** only when its public deployment has been smoke-tested. No unverified deployment link is presented here.
+- [AI Resume Enhancer](https://github.com/sravan-jetangula/AI-resume-enhancer) — early resume-processing prototype. Its current scoring is keyword-overlap based and its improvement output is template-generated; it is **not** an ATS validation product or a verified LLM resume writer.
+- [Lead Intelligence Agent](https://github.com/sravan-jetangula/lead-intelligence-agent) — proof of concept using title-keyword scoring and sample rows; not a production lead-enrichment service.
+- [Multi-Agent Research Assistant](https://github.com/sravan-jetangula/multi-agent-research-assistant) — current code is a single-request Groq research-report generator. Despite the repository name, the checked implementation does not currently orchestrate multiple agents.
+
+### Evidence and transparency
+
+- Project maturity labels describe the state represented by the repository, not production readiness.
+- No public deployment URLs are listed here because I have not independently smoke-tested a current deployment.
+- Screenshots are not yet committed to these repositories. I will add real captures after the corresponding UI is run and checked; generated mockups are not presented as product screenshots.
+- Check each repository's README for setup requirements, data prerequisites, configuration and known limitations.
 
 ## Experience & training
 
